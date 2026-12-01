@@ -15,7 +15,7 @@ test('portfolio page contains the core recruiting sections', async () => {
 test('portfolio page links public GitHub projects', async () => {
   const html = await read('index.html');
 
-  for (const repo of ['hiyeonwhy/gotya-culture-curation', 'JJ-Yurim/itdam-project', 'JJ-Yurim/kkakkung-project']) {
+  for (const repo of ['JJ-Yurim/gotya-portfolio', 'JJ-Yurim/itdam-portfolio', 'JJ-Yurim/kkakkung-portfolio', 'JJ-Yurim/ontologenie-project']) {
     assert.match(html, new RegExp(`https://github.com/${repo}`));
   }
 });

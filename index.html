@@ -244,6 +244,9 @@ try {
                 </details>
               </details>
             </section>
+            <div class="evidence-links" aria-label="온톨로지니 구현 근거">
+              <a class="detail-link" href="https://github.com/JJ-Yurim/ontologenie-project#readme" target="_blank" rel="noreferrer">GitHub README</a>
+            </div>
             <section><h4>업무 데이터를 다루며 배운 점</h4><p>여러 담당자가 같은 정보를 다룰 때는 화면에 보이는 내용과 실제 저장 상태가 일치해야 합니다. 권한과 최신 상태를 확인하고, 실패한 변경을 되돌리며, 처리 근거를 남기는 과정을 구현했습니다. 호텔에서 예약과 요금을 반복 확인했던 경험을 바탕으로 사용자가 안심하고 사용할 수 있는 업무 시스템을 고민하고 있습니다.</p></section>
           </div>
         </article>
@@ -293,7 +296,7 @@ try {
                   <dt>검증 근거</dt><dd>렌더링 테스트가 교환 전후를 비교해 미탐색 칸은 줄고 바닥과 벽의 표시가 늘어나는지 검사합니다.</dd></dl>
                 <details class="case-evidence">
                   <summary>테스트 코드 보기 <span>· 지도 교환 전후 바닥·벽 표시 비교</span></summary>
-                  <figure class="case-code"><figcaption><span>TypeScript · 테스트 발췌</span><a href="https://github.com/JJ-Yurim/kkakkung-project/blob/5caffc160a955a7b272dc8e616a10c8d99d25837/apps/web/src/features/game/map/minimap-render.test.ts#L199-L204" target="_blank" rel="noreferrer">minimap-render.test.ts</a></figcaption>
+                  <figure class="case-code"><figcaption><span>TypeScript · 테스트 발췌</span><a href="https://github.com/JJ-Yurim/kkakkung-portfolio/blob/046c5afac9239af62f6a308233b4f1c740ac6542/apps/web/src/features/game/map/minimap-render.test.ts#L199-L204" target="_blank" rel="noreferrer">minimap-render.test.ts</a></figcaption>
                     <pre tabindex="0" aria-label="테스트 코드 · 지도 교환 전후 바닥·벽 표시 비교" role="region"><code>expect(fillsOf(second.calls, MINIMAP_COLORS.floor).length).toBeGreaterThan(
   fillsOf(first.calls, MINIMAP_COLORS.floor).length,
 );
@@ -310,14 +313,14 @@ expect(fillsOf(second.calls, MINIMAP_COLORS.wall).length).toBeGreaterThan(
                   <dt>검증 근거</dt><dd>같은 준비 상태에서 마이크 거절은 허용하고, 소리 재생이 잠기면 진행을 막는 두 경우가 테스트에 담겨 있습니다.</dd></dl>
                 <details class="case-evidence">
                   <summary>구현 코드 보기 <span>· 게임 시작에 필요한 장치 조건</span></summary>
-                  <figure class="case-code"><figcaption><span>TypeScript · 구현 발췌</span><a href="https://github.com/JJ-Yurim/kkakkung-project/blob/5caffc160a955a7b272dc8e616a10c8d99d25837/apps/web/src/features/game/flow/device-readiness.ts#L2-L6" target="_blank" rel="noreferrer">device-readiness.ts</a></figcaption>
+                  <figure class="case-code"><figcaption><span>TypeScript · 구현 발췌</span><a href="https://github.com/JJ-Yurim/kkakkung-portfolio/blob/046c5afac9239af62f6a308233b4f1c740ac6542/apps/web/src/features/game/flow/device-readiness.ts#L2-L6" target="_blank" rel="noreferrer">device-readiness.ts</a></figcaption>
                     <pre tabindex="0" aria-label="구현 코드 · 게임 시작에 필요한 장치 조건" role="region"><code>export const deviceReady = (status: DeviceStatus) =&gt;
   status.camera === &#x27;ready&#x27; &amp;&amp;
   status.vision === &#x27;ready&#x27; &amp;&amp;
   status.calibration === &#x27;ready&#x27; &amp;&amp;
   status.audioPlayback === &#x27;ready&#x27;;</code></pre>
                   </figure>
-                  <a class="case-link" href="https://github.com/JJ-Yurim/kkakkung-project/blob/5caffc160a955a7b272dc8e616a10c8d99d25837/apps/web/src/features/game/flow/device-readiness.test.ts#L3-L15" target="_blank" rel="noreferrer">관련 테스트 보기</a>
+                  <a class="case-link" href="https://github.com/JJ-Yurim/kkakkung-portfolio/blob/046c5afac9239af62f6a308233b4f1c740ac6542/apps/web/src/features/game/flow/device-readiness.test.ts#L3-L15" target="_blank" rel="noreferrer">관련 테스트 보기</a>
                 </details>
               </details>
               <details class="case-entry">
@@ -327,7 +330,7 @@ expect(fillsOf(second.calls, MINIMAP_COLORS.wall).length).toBeGreaterThan(
                   <dt>검증 근거</dt><dd>팀 테스트에서는 다른 다섯 명의 연결 식별자가 유지되고 이전 연결 요청이 거절되는지 확인합니다. 실기기에서 카메라 멈춤이 해소됐는지는 추가 확인이 필요합니다.</dd></dl>
                 <details class="case-evidence">
                   <summary>테스트 코드 보기 <span>· 재접속 전 연결 요청 거절</span></summary>
-                  <figure class="case-code"><figcaption><span>TypeScript · 테스트 발췌</span><a href="https://github.com/JJ-Yurim/kkakkung-project/blob/5caffc160a955a7b272dc8e616a10c8d99d25837/server/test/media/generation-transition.test.ts#L341-L346" target="_blank" rel="noreferrer">generation-transition.test.ts</a></figcaption>
+                  <figure class="case-code"><figcaption><span>TypeScript · 테스트 발췌</span><a href="https://github.com/JJ-Yurim/kkakkung-portfolio/blob/046c5afac9239af62f6a308233b4f1c740ac6542/server/test/media/generation-transition.test.ts#L341-L346" target="_blank" rel="noreferrer">generation-transition.test.ts</a></figcaption>
                     <pre tabindex="0" aria-label="테스트 코드 · 재접속 전 연결 요청 거절" role="region"><code>await s.transition.replace(prepareRequest);
 await s.transition.replace(nextRequest);
 expect(await s.transition.replace(prepareRequest)).toMatchObject({
@@ -347,10 +350,10 @@ expect(await s.transition.replace(prepareRequest)).toMatchObject({
               <figcaption>서버 원본 상태를 역할별 공개 정보로 변환해 술래/도망자 화면에 필요한 정보만 전달했습니다.</figcaption>
             </figure>
             <div class="evidence-links" aria-label="까꿍 구현과 측정 근거">
-              <a class="detail-link" href="https://github.com/JJ-Yurim/kkakkung-project" target="_blank" rel="noreferrer">GitHub README</a>
-              <a class="detail-link" href="https://github.com/JJ-Yurim/kkakkung-project/blob/5caffc160a955a7b272dc8e616a10c8d99d25837/apps/web/src/features/game/flow/GameHud.tsx" target="_blank" rel="noreferrer">HUD 구현 코드</a>
-              <a class="detail-link" href="https://github.com/JJ-Yurim/kkakkung-project/blob/5caffc160a955a7b272dc8e616a10c8d99d25837/docs/spec/decisions.md#L129-L141" target="_blank" rel="noreferrer">전송 최적화 측정 기록</a>
-              <a class="detail-link" href="https://github.com/JJ-Yurim/kkakkung-project/blob/5caffc160a955a7b272dc8e616a10c8d99d25837/docs/operations.md#L32" target="_blank" rel="noreferrer">부하 검증 범위</a>
+              <a class="detail-link" href="https://github.com/JJ-Yurim/kkakkung-portfolio#readme" target="_blank" rel="noreferrer">GitHub README</a>
+              <a class="detail-link" href="https://github.com/JJ-Yurim/kkakkung-portfolio/blob/046c5afac9239af62f6a308233b4f1c740ac6542/apps/web/src/features/game/flow/GameHud.tsx" target="_blank" rel="noreferrer">HUD 구현 코드</a>
+              <a class="detail-link" href="https://github.com/JJ-Yurim/kkakkung-portfolio/blob/046c5afac9239af62f6a308233b4f1c740ac6542/README.md#검증-명령과-측정-범위" target="_blank" rel="noreferrer">전송 최적화 측정 기록</a>
+              <a class="detail-link" href="https://github.com/JJ-Yurim/kkakkung-portfolio/blob/046c5afac9239af62f6a308233b4f1c740ac6542/scripts/run-game-load.mjs" target="_blank" rel="noreferrer">부하 시험 코드</a>
             </div>
             <details class="implementation-case">
               <summary>구현 코드 더 보기 <span>· 지금 가능한 행동을 상태 문구로 알리기</span></summary>
@@ -358,7 +361,7 @@ expect(await s.transition.replace(prepareRequest)).toMatchObject({
                 <div class="implementation-explanation">
                   <div><h5>어떤 문제였나요?</h5><p>이동·장비 설치·구속 등 상태에 따라 할 수 있는 행동이 달라, 색이나 화면 효과만으로는 현재 상황을 파악하기 어려웠습니다.</p></div>
                   <div><h5>어떻게 풀었나요?</h5><p>서버에서 받은 플레이어 상태를 하나의 상태 값과 안내 문구로 바꾸어 표현했습니다.</p></div>
-                  <div class="implementation-evidence"><h5>확인할 근거</h5><p>현재 공개 버전에서 이 코드는 화면을 읽어주는 보조 기능에 사용됩니다. 플레이어의 상태를 안내 문구로 바꾸는 부분을 확인할 수 있습니다.</p><a href="https://github.com/JJ-Yurim/kkakkung-project/blob/5caffc160a955a7b272dc8e616a10c8d99d25837/apps/web/src/features/game/flow/GameHud.tsx#L31-L43" target="_blank" rel="noreferrer">상태 문구 원본 코드 보기 <span aria-hidden="true">↗</span></a></div>
+                  <div class="implementation-evidence"><h5>확인할 근거</h5><p>현재 공개 버전에서 이 코드는 화면을 읽어주는 보조 기능에 사용됩니다. 플레이어의 상태를 안내 문구로 바꾸는 부분을 확인할 수 있습니다.</p><a href="https://github.com/JJ-Yurim/kkakkung-portfolio/blob/046c5afac9239af62f6a308233b4f1c740ac6542/apps/web/src/features/game/flow/GameHud.tsx#L31-L43" target="_blank" rel="noreferrer">상태 문구 원본 코드 보기 <span aria-hidden="true">↗</span></a></div>
                 </div>
                 <div class="code-panel"><div class="code-file"><span class="code-window-dots" aria-hidden="true">● ● ●</span><span>GameHud.tsx</span><span class="code-language">TypeScript</span></div><p class="code-reading-note">원본 코드 발췌 · 이해를 돕는 한국어 주석 추가 · 숫자 줄 번호는 원본 기준입니다.</p><pre tabindex="0" role="region" aria-label="지금 가능한 행동을 상태 문구로 알리기 코드"><code><span class="code-line" data-line="31"><span class="token comment">// 상태는 문구와 data-state를 함께 쓰고 색만으로 전달하지 않는다(V4).</span></span><span class="code-line code-annotation" data-line="·"><span class="token comment">// 현재 상태와 사용자에게 보여줄 안내를 함께 정합니다.</span></span><span class="code-line is-highlighted" data-line="32"><span class="token keyword">const</span> [state, condition] =</span><span class="code-line code-annotation" data-line="·"><span class="token comment">  // 구속 상태라면 다른 행동보다 먼저 안내합니다.</span></span><span class="code-line is-highlighted" data-line="33">  self.restraintUntilTick !== <span class="token keyword">null</span> &amp;&amp; round.serverTick &lt; self.restraintUntilTick</span><span class="code-line is-highlighted" data-line="34">    ? ([<span class="token string">'restrained'</span>, <span class="token string">'구속 중 · 풀릴 때까지 기다리세요'</span>] as <span class="token keyword">const</span>)</span><span class="code-line code-annotation" data-line="·"><span class="token comment">    // 탈출 동작과 장비 설치도 각각 구분합니다.</span></span><span class="code-line" data-line="35">    : self.challenge</span><span class="code-line is-highlighted" data-line="36">      ? ([<span class="token string">'challenge'</span>, <span class="token string">'탈출 동작 진행 중'</span>] as <span class="token keyword">const</span>)</span><span class="code-line" data-line="37">      : self.installation</span><span class="code-line is-highlighted" data-line="38">        ? ([<span class="token string">'installing'</span>, <span class="token string">'장비 설치 중'</span>] as <span class="token keyword">const</span>)</span><span class="code-line code-annotation" data-line="·"><span class="token comment">        // 진행 중인 행동에 따라 회전·이동을 알립니다.</span></span><span class="code-line" data-line="39">        : self.action?.kind === <span class="token string">'turn'</span></span><span class="code-line is-highlighted" data-line="40">          ? ([<span class="token string">'turning'</span>, <span class="token string">'회전 중'</span>] as <span class="token keyword">const</span>)</span><span class="code-line" data-line="41">          : self.action</span><span class="code-line is-highlighted" data-line="42">            ? ([<span class="token string">'moving'</span>, <span class="token string">'이동 중'</span>] as <span class="token keyword">const</span>)</span><span class="code-line code-annotation" data-line="·"><span class="token comment">            // 진행 중인 행동이 없으면 행동 가능으로 안내합니다.</span></span><span class="code-line" data-line="43">            : ([<span class="token string">'ready'</span>, <span class="token string">'행동 가능'</span>] as <span class="token keyword">const</span>);</span></code></pre></div>
               </div>
@@ -411,12 +414,12 @@ expect(await s.transition.replace(prepareRequest)).toMatchObject({
                   <dt>검증 근거</dt><dd>평가 응답을 보류하고 새 문장을 입력한 뒤 응답을 돌려줍니다. 화면 테스트는 새 입력이 남고 이전 버전 주소가 정리되는지 확인합니다.</dd></dl>
                 <details class="case-evidence">
                   <summary>구현 코드 보기 <span>· 평가를 기다리며 작성한 문장 보존</span></summary>
-                  <figure class="case-code"><figcaption><span>TypeScript (TSX) · 구현 발췌</span><a href="https://github.com/JJ-Yurim/itdam-project/blob/ca438efd7b155b1d757a9e27930354900014b658/frontend/src/features/sentences/components/SentenceDraftEditor.tsx#L252-L254" target="_blank" rel="noreferrer">SentenceDraftEditor.tsx</a></figcaption>
+                  <figure class="case-code"><figcaption><span>TypeScript (TSX) · 구현 발췌</span><a href="https://github.com/JJ-Yurim/itdam-portfolio/blob/cb9ccff32e5904953da62c8b602408a9b26edbe6/frontend/src/features/sentences/components/SentenceDraftEditor.tsx#L252-L254" target="_blank" rel="noreferrer">SentenceDraftEditor.tsx</a></figcaption>
                     <pre tabindex="0" aria-label="구현 코드 · 평가를 기다리며 작성한 문장 보존" role="region"><code>// 결과를 기다리는 동안 이미 다음 문장을 쓰기 시작했다면 그 입력을 지우지 않는다.
 // 평가한 내용이 그대로 남아 있을 때만 비워 다음 문장 자리를 만든다.
 const keptContent = contentRef.current === evaluatedContent ? &#x27;&#x27; : contentRef.current;</code></pre>
                   </figure>
-                  <a class="case-link" href="https://github.com/JJ-Yurim/itdam-project/blob/ca438efd7b155b1d757a9e27930354900014b658/frontend/src/pages/SentenceCreatePage.test.tsx#L222-L280" target="_blank" rel="noreferrer">관련 테스트 보기</a>
+                  <a class="case-link" href="https://github.com/JJ-Yurim/itdam-portfolio/blob/cb9ccff32e5904953da62c8b602408a9b26edbe6/frontend/src/pages/SentenceCreatePage.test.tsx#L222-L280" target="_blank" rel="noreferrer">관련 테스트 보기</a>
                 </details>
               </details>
               <details class="case-entry">
@@ -426,7 +429,7 @@ const keptContent = contentRef.current === evaluatedContent ? &#x27;&#x27; : con
                   <dt>검증 근거</dt><dd>모의 API로 인증 만료와 충돌 응답을 각각 반환해 로그인 이동, 제출 버튼 상태, 이전 안내 제거를 확인하는 테스트를 연결했습니다.</dd></dl>
                 <details class="case-evidence">
                   <summary>테스트 코드 보기 <span>· 제출 실패 시 사용자 안내</span></summary>
-                  <figure class="case-code"><figcaption><span>TypeScript (TSX) · 테스트 발췌</span><a href="https://github.com/JJ-Yurim/itdam-project/blob/ca438efd7b155b1d757a9e27930354900014b658/frontend/src/pages/BossBattlePage.test.tsx#L397-L402" target="_blank" rel="noreferrer">BossBattlePage.test.tsx</a></figcaption>
+                  <figure class="case-code"><figcaption><span>TypeScript (TSX) · 테스트 발췌</span><a href="https://github.com/JJ-Yurim/itdam-portfolio/blob/cb9ccff32e5904953da62c8b602408a9b26edbe6/frontend/src/pages/BossBattlePage.test.tsx#L397-L402" target="_blank" rel="noreferrer">BossBattlePage.test.tsx</a></figcaption>
                     <pre tabindex="0" aria-label="테스트 코드 · 제출 실패 시 사용자 안내" role="region"><code>expect(await screen.findByRole(&#x27;alert&#x27;)).toHaveTextContent(
   &#x27;원정 상태가 변경됐거나 이미 제출한 문장입니다&#x27;,
 );
@@ -443,7 +446,7 @@ expect(screen.getByRole(&#x27;button&#x27;, { name: &#x27;이 문장으로 제�
                   <dt>검증 근거</dt><dd>11번째 문장을 제출한 뒤 첫 페이지로 돌아와도 방금 가한 피해량이 표시되는지 확인하는 화면 테스트입니다.</dd></dl>
                 <details class="case-evidence">
                   <summary>테스트 코드 보기 <span>· 페이지 이동 후 공격 결과 유지</span></summary>
-                  <figure class="case-code"><figcaption><span>TypeScript (TSX) · 테스트 발췌</span><a href="https://github.com/JJ-Yurim/itdam-project/blob/ca438efd7b155b1d757a9e27930354900014b658/frontend/src/pages/BossBattlePage.test.tsx#L797-L804" target="_blank" rel="noreferrer">BossBattlePage.test.tsx</a></figcaption>
+                  <figure class="case-code"><figcaption><span>TypeScript (TSX) · 테스트 발췌</span><a href="https://github.com/JJ-Yurim/itdam-portfolio/blob/cb9ccff32e5904953da62c8b602408a9b26edbe6/frontend/src/pages/BossBattlePage.test.tsx#L797-L804" target="_blank" rel="noreferrer">BossBattlePage.test.tsx</a></figcaption>
                     <pre tabindex="0" aria-label="테스트 코드 · 페이지 이동 후 공격 결과 유지" role="region"><code>await waitFor(() =&gt; {
   expect(
     screen.queryByRole(&#x27;navigation&#x27;, { name: &#x27;제출 가능 문장 페이지&#x27; }),
@@ -464,9 +467,9 @@ expect(screen.getByRole(&#x27;status&#x27;, { name: &#x27;64 데미지&#x27; }))
               <figcaption>입력 상태와 저장 상태를 분리해 마지막 문장이 안정적으로 서버에 반영되도록 만든 흐름입니다.</figcaption>
             </figure>
             <div class="evidence-links" aria-label="잇담 구현 근거">
-              <a class="detail-link" href="https://github.com/JJ-Yurim/itdam-project" target="_blank" rel="noreferrer">GitHub README</a>
-              <a class="detail-link" href="https://github.com/JJ-Yurim/itdam-project/blob/ca438efd7b155b1d757a9e27930354900014b658/frontend/src/features/sentences/components/SentenceDraftEditor.tsx#L166-L235" target="_blank" rel="noreferrer">저장 중복 방지 코드</a>
-              <a class="detail-link" href="https://github.com/JJ-Yurim/itdam-project/blob/ca438efd7b155b1d757a9e27930354900014b658/frontend/src/pages/SentenceCreatePage.test.tsx#L57-L116" target="_blank" rel="noreferrer">최종 수동 저장 테스트</a>
+              <a class="detail-link" href="https://github.com/JJ-Yurim/itdam-portfolio#readme" target="_blank" rel="noreferrer">GitHub README</a>
+              <a class="detail-link" href="https://github.com/JJ-Yurim/itdam-portfolio/blob/cb9ccff32e5904953da62c8b602408a9b26edbe6/frontend/src/features/sentences/components/SentenceDraftEditor.tsx#L166-L235" target="_blank" rel="noreferrer">저장 중복 방지 코드</a>
+              <a class="detail-link" href="https://github.com/JJ-Yurim/itdam-portfolio/blob/cb9ccff32e5904953da62c8b602408a9b26edbe6/frontend/src/pages/SentenceCreatePage.test.tsx#L57-L116" target="_blank" rel="noreferrer">최종 수동 저장 테스트</a>
             </div>
             <details class="implementation-case">
               <summary>초기 구현 코드 더 보기 <span>· 겹친 저장 요청과 같은 내용을 구분하기</span></summary>
@@ -474,7 +477,7 @@ expect(screen.getByRole(&#x27;status&#x27;, { name: &#x27;64 데미지&#x27; }))
                 <div class="implementation-explanation">
                   <div><h5>어떤 문제였나요?</h5><p>저장 버튼과 예약된 자동 저장이 겹치면 같은 내용이 중복 저장될 수 있었습니다.</p></div>
                   <div><h5>어떻게 풀었나요?</h5><p>진행 중 요청은 대기 상태로 기록하고, 마지막으로 저장한 내용과 같으면 새 요청을 만들지 않는 분기를 두었습니다.</p></div>
-                  <div class="implementation-evidence"><h5>확인할 근거</h5><p>초기 자동·수동 저장 병행 단계의 코드입니다. 최종 화면이 수동 저장 방식으로 바뀐 내용은 본문과 공개 테스트에서 구분해 설명합니다.</p><a href="https://github.com/JJ-Yurim/itdam-project/blob/ca438efd7b155b1d757a9e27930354900014b658/frontend/src/features/sentences/components/SentenceDraftEditor.tsx#L170-L186" target="_blank" rel="noreferrer">초기 저장 처리 원본 보기 <span aria-hidden="true">↗</span></a><a href="https://github.com/JJ-Yurim/itdam-project/blob/ca438efd7b155b1d757a9e27930354900014b658/frontend/src/pages/SentenceCreatePage.test.tsx#L57-L116" target="_blank" rel="noreferrer">최종 수동 저장 테스트 보기 <span aria-hidden="true">↗</span></a></div>
+                  <div class="implementation-evidence"><h5>확인할 근거</h5><p>초기 자동·수동 저장 병행 단계의 코드입니다. 최종 화면이 수동 저장 방식으로 바뀐 내용은 본문과 공개 테스트에서 구분해 설명합니다.</p><a href="https://github.com/JJ-Yurim/itdam-portfolio/blob/cb9ccff32e5904953da62c8b602408a9b26edbe6/frontend/src/features/sentences/components/SentenceDraftEditor.tsx#L170-L186" target="_blank" rel="noreferrer">초기 저장 처리 원본 보기 <span aria-hidden="true">↗</span></a><a href="https://github.com/JJ-Yurim/itdam-portfolio/blob/cb9ccff32e5904953da62c8b602408a9b26edbe6/frontend/src/pages/SentenceCreatePage.test.tsx#L57-L116" target="_blank" rel="noreferrer">최종 수동 저장 테스트 보기 <span aria-hidden="true">↗</span></a></div>
                 </div>
                 <div class="code-panel"><div class="code-file"><span class="code-window-dots" aria-hidden="true">● ● ●</span><span>SentenceDraftEditor.tsx</span><span class="code-language">TypeScript</span></div><p class="code-reading-note">원본 코드 발췌 · 이해를 돕는 한국어 주석 추가 · 숫자 줄 번호는 원본 기준입니다.</p><pre tabindex="0" role="region" aria-label="겹친 저장 요청과 같은 내용을 구분하기 코드"><code><span class="code-line code-annotation" data-line="·"><span class="token comment">// 내용이 없거나 너무 길거나 저장 중이면 요청하지 않습니다.</span></span><span class="code-line" data-line="170"><span class="token keyword">if</span> (!contentToSave.trim() || content.length &gt; MAX_CONTENT_LENGTH || isSaving) {</span><span class="code-line" data-line="171">  <span class="token keyword">return</span> <span class="token keyword">null</span>;</span><span class="code-line" data-line="172">}</span><span class="code-line" data-line="173"> </span><span class="code-line" data-line="174"><span class="token comment">// 진행 중인 저장이 있으면(연타·타이머 중복 실행) 버리지 않고 pending으로</span></span><span class="code-line" data-line="175"><span class="token comment">// 기록한다. 진행 중 저장이 끝나면 최신 내용 기준으로 이어서 저장된다.</span></span><span class="code-line code-annotation" data-line="·"><span class="token comment">// 앞선 저장이 끝난 뒤 최신 입력을 저장하도록 표시합니다.</span></span><span class="code-line is-highlighted" data-line="176"><span class="token keyword">if</span> (inFlightSaveRef.current) {</span><span class="code-line is-highlighted" data-line="177">  setHasPendingSave(<span class="token keyword">true</span>);</span><span class="code-line" data-line="178">  <span class="token keyword">return</span> <span class="token keyword">null</span>;</span><span class="code-line" data-line="179">}</span><span class="code-line" data-line="180"> </span><span class="code-line" data-line="181"><span class="token comment">// 마지막으로 저장한 내용과 동일하면(수동 저장 직후 예약돼 있던 자동 저장이</span></span><span class="code-line" data-line="182"><span class="token comment">// 늦게 실행되는 경우) 요청을 만들지 않고 이미 저장된 버전 id를 돌려준다.</span></span><span class="code-line" data-line="183"><span class="token comment">// 수정 모드는 같은 내용도 새 버전 생성이 목적이라 예외.</span></span><span class="code-line code-annotation" data-line="·"><span class="token comment">// 내용이 같으면 새 요청 대신 기존 저장 결과를 사용합니다.</span></span><span class="code-line is-highlighted" data-line="184"><span class="token keyword">if</span> (!isRevisionMode &amp;&amp; contentToSave === lastSavedContentRef.current) {</span><span class="code-line is-highlighted" data-line="185">  <span class="token keyword">return</span> versionId;</span><span class="code-line" data-line="186">}</span></code></pre></div>
               </div>
@@ -544,7 +547,7 @@ else:
                   <dt>검증 근거</dt><dd>API 테스트에서는 후보 밖의 영화 ID를 반환하도록 한 뒤, 실제 영화 ID가 추천 결과에 들어가는지 확인합니다.</dd></dl>
                 <details class="case-evidence">
                   <summary>구현 코드 보기 <span>· 추천 후보와 중복 ID 확인</span></summary>
-                  <figure class="case-code"><figcaption><span>Python · 구현 발췌</span><a href="https://github.com/hiyeonwhy/gotya-culture-curation/blob/2c6e688151f491a869cc8de2b64485d4fcea71b0/backend/tastes/services/recommendation_service.py#L81-L88" target="_blank" rel="noreferrer">recommendation_service.py</a></figcaption>
+                  <figure class="case-code"><figcaption><span>Python · 구현 발췌</span><a href="https://github.com/JJ-Yurim/gotya-portfolio/blob/1cf9a5a3a97df0b37af8af512162301b2c168a68/backend/tastes/services/recommendation_service.py#L81-L88" target="_blank" rel="noreferrer">recommendation_service.py</a></figcaption>
                     <pre tabindex="0" aria-label="구현 코드 · 추천 후보와 중복 ID 확인" role="region"><code>if content_id in used_ids or content_id not in candidate_by_id:
     continue
 candidate = candidate_by_id[content_id]
@@ -554,7 +557,7 @@ if isinstance(raw, dict):
 selected.append((candidate, reason or _default_reason(profile, candidate)))
 used_ids.add(content_id)</code></pre>
                   </figure>
-                  <a class="case-link" href="https://github.com/hiyeonwhy/gotya-culture-curation/blob/2c6e688151f491a869cc8de2b64485d4fcea71b0/backend/tastes/tests.py#L351-L370" target="_blank" rel="noreferrer">관련 테스트 보기</a>
+                  <a class="case-link" href="https://github.com/JJ-Yurim/gotya-portfolio/blob/1cf9a5a3a97df0b37af8af512162301b2c168a68/backend/tastes/tests.py#L351-L370" target="_blank" rel="noreferrer">관련 테스트 보기</a>
                 </details>
               </details>
             </section>
@@ -566,11 +569,11 @@ used_ids.add(content_id)</code></pre>
               <figcaption>공통 콘텐츠 모델을 기준으로 추천과 사용자 상호작용을 재사용하도록 설계했습니다.</figcaption>
             </figure>
             <div class="evidence-links" aria-label="GotYA 데이터 설계와 LLM 구현 근거">
-              <a class="detail-link" href="https://github.com/hiyeonwhy/gotya-culture-curation/blob/2c6e688151f491a869cc8de2b64485d4fcea71b0/backend/tastes/services/gms_client.py" target="_blank" rel="noreferrer">LLM API 호출 코드</a>
-              <a class="detail-link" href="https://github.com/hiyeonwhy/gotya-culture-curation/blob/2c6e688151f491a869cc8de2b64485d4fcea71b0/backend/tastes/services/recommendation_service.py" target="_blank" rel="noreferrer">추천 검증·대체 처리 코드</a>
-              <a class="detail-link" href="https://github.com/hiyeonwhy/gotya-culture-curation" target="_blank" rel="noreferrer">GitHub README</a>
-              <a class="detail-link" href="https://github.com/hiyeonwhy/gotya-culture-curation/blob/2c6e688151f491a869cc8de2b64485d4fcea71b0/backend/tastes/models.py#L98-L238" target="_blank" rel="noreferrer">공통 콘텐츠·찜 모델</a>
-              <a class="detail-link" href="https://github.com/hiyeonwhy/gotya-culture-curation/blob/2c6e688151f491a869cc8de2b64485d4fcea71b0/backend/movies/models.py#L6" target="_blank" rel="noreferrer">영화 상세 모델</a>
+              <a class="detail-link" href="https://github.com/JJ-Yurim/gotya-portfolio/blob/1cf9a5a3a97df0b37af8af512162301b2c168a68/backend/tastes/services/gms_client.py" target="_blank" rel="noreferrer">LLM API 호출 코드</a>
+              <a class="detail-link" href="https://github.com/JJ-Yurim/gotya-portfolio/blob/1cf9a5a3a97df0b37af8af512162301b2c168a68/backend/tastes/services/recommendation_service.py" target="_blank" rel="noreferrer">추천 검증·대체 처리 코드</a>
+              <a class="detail-link" href="https://github.com/JJ-Yurim/gotya-portfolio#readme" target="_blank" rel="noreferrer">GitHub README</a>
+              <a class="detail-link" href="https://github.com/JJ-Yurim/gotya-portfolio/blob/1cf9a5a3a97df0b37af8af512162301b2c168a68/backend/tastes/models.py#L98-L238" target="_blank" rel="noreferrer">공통 콘텐츠·찜 모델</a>
+              <a class="detail-link" href="https://github.com/JJ-Yurim/gotya-portfolio/blob/1cf9a5a3a97df0b37af8af512162301b2c168a68/backend/movies/models.py#L6" target="_blank" rel="noreferrer">영화 상세 모델</a>
             </div>
             <details class="implementation-case">
               <summary>구현 코드 더 보기 <span>· AI 응답을 그대로 믿지 않는 추천 처리</span></summary>
@@ -578,7 +581,7 @@ used_ids.add(content_id)</code></pre>
                 <div class="implementation-explanation">
                   <div><h5>어떤 문제였나요?</h5><p>AI가 돌려준 추천에 실제 후보에 없는 ID나 같은 콘텐츠가 섞일 수 있었습니다.</p></div>
                   <div><h5>어떻게 풀었나요?</h5><p>응답 ID를 DB 후보와 대조하고 중복을 제외했습니다. 부족한 추천은 준비한 후보에서 채우는 흐름으로 연결했습니다.</p></div>
-                  <div class="implementation-evidence"><h5>확인할 근거</h5><p>아래는 공개 저장소에 있는 검증·보완 분기입니다. 강조한 줄에서 유효하지 않은 ID와 중복을 걸러냅니다.</p><a href="https://github.com/hiyeonwhy/gotya-culture-curation/blob/2c6e688151f491a869cc8de2b64485d4fcea71b0/backend/tastes/services/recommendation_service.py#L75-L99" target="_blank" rel="noreferrer">원본 코드와 앞뒤 맥락 보기 <span aria-hidden="true">↗</span></a></div>
+                  <div class="implementation-evidence"><h5>확인할 근거</h5><p>아래는 공개 저장소에 있는 검증·보완 분기입니다. 강조한 줄에서 유효하지 않은 ID와 중복을 걸러냅니다.</p><a href="https://github.com/JJ-Yurim/gotya-portfolio/blob/1cf9a5a3a97df0b37af8af512162301b2c168a68/backend/tastes/services/recommendation_service.py#L75-L99" target="_blank" rel="noreferrer">원본 코드와 앞뒤 맥락 보기 <span aria-hidden="true">↗</span></a></div>
                 </div>
                 <div class="code-panel"><div class="code-file"><span class="code-window-dots" aria-hidden="true">● ● ●</span><span>recommendation_service.py</span><span class="code-language">Python</span></div><p class="code-reading-note">원본 코드 발췌 · 이해를 돕는 한국어 주석 추가 · 숫자 줄 번호는 원본 기준입니다.</p><pre tabindex="0" role="region" aria-label="AI 응답을 그대로 믿지 않는 추천 처리 코드"><code><span class="code-line code-annotation" data-line="·"><span class="token comment"># AI가 반환한 항목을 하나씩 확인합니다.</span></span><span class="code-line" data-line="75"><span class="token keyword">for</span> raw <span class="token keyword">in</span> raw_rows:</span><span class="code-line" data-line="76">    raw_id = raw.get(<span class="token string">&quot;content_item_id&quot;</span>) <span class="token keyword">if</span> isinstance(raw, dict) <span class="token keyword">else</span> raw</span><span class="code-line code-annotation" data-line="·"><span class="token comment">    # ID를 숫자로 바꿀 수 없으면 제외합니다.</span></span><span class="code-line" data-line="77">    <span class="token keyword">try</span>:</span><span class="code-line" data-line="78">        content_id = int(raw_id)</span><span class="code-line is-highlighted" data-line="79">    except (TypeError, ValueError):</span><span class="code-line is-highlighted" data-line="80">        <span class="token keyword">continue</span></span><span class="code-line code-annotation" data-line="·"><span class="token comment">    # 중복이거나 DB 후보에 없는 ID는 사용하지 않습니다.</span></span><span class="code-line is-highlighted" data-line="81">    <span class="token keyword">if</span> content_id <span class="token keyword">in</span> used_ids <span class="token keyword">or</span> content_id <span class="token keyword">not</span> <span class="token keyword">in</span> candidate_by_id:</span><span class="code-line is-highlighted" data-line="82">        <span class="token keyword">continue</span></span><span class="code-line" data-line="83">    candidate = candidate_by_id[content_id]</span><span class="code-line" data-line="84">    reason = <span class="token string">&quot;&quot;</span></span><span class="code-line code-annotation" data-line="·"><span class="token comment">    # 추천 이유가 비어 있으면 기본 설명으로 채웁니다.</span></span><span class="code-line" data-line="85">    <span class="token keyword">if</span> isinstance(raw, dict):</span><span class="code-line is-highlighted" data-line="86">        reason = str(raw.get(<span class="token string">&quot;reason&quot;</span>) <span class="token keyword">or</span> <span class="token string">&quot;&quot;</span>).strip()[:<span class="token number">300</span>]</span><span class="code-line is-highlighted" data-line="87">    selected.append((candidate, reason <span class="token keyword">or</span> _default_reason(profile, candidate)))</span><span class="code-line" data-line="88">    used_ids.add(content_id)</span><span class="code-line" data-line="89">    <span class="token keyword">if</span> len(selected) &gt;= per_type:</span><span class="code-line" data-line="90">        <span class="token keyword">break</span></span><span class="code-line" data-line="91"> </span><span class="code-line code-annotation" data-line="·"><span class="token comment"># 추천 개수가 부족하면 준비한 DB 후보로 보충합니다.</span></span><span class="code-line" data-line="92"><span class="token keyword">for</span> candidate <span class="token keyword">in</span> candidates[content_type]:</span><span class="code-line" data-line="93">    content_id = candidate[<span class="token string">&quot;content_item_id&quot;</span>]</span><span class="code-line" data-line="94">    <span class="token keyword">if</span> len(selected) &gt;= per_type:</span><span class="code-line" data-line="95">        <span class="token keyword">break</span></span><span class="code-line code-annotation" data-line="·"><span class="token comment">    # 이미 선택한 항목은 다시 넣지 않습니다.</span></span><span class="code-line" data-line="96">    <span class="token keyword">if</span> content_id <span class="token keyword">in</span> used_ids:</span><span class="code-line" data-line="97">        <span class="token keyword">continue</span></span><span class="code-line" data-line="98">    selected.append((candidate, _default_reason(profile, candidate)))</span><span class="code-line" data-line="99">    used_ids.add(content_id)</span></code></pre></div>
               </div>
