@@ -14,9 +14,19 @@ test('portfolio page contains the core recruiting sections', async () => {
 
 test('portfolio page links public GitHub projects', async () => {
   const html = await read('index.html');
+  const repositories = {
+    gotya: 'gotya-portfolio',
+    itdam: 'itdam-portfolio',
+    kkakkung: 'kkakkung-portfolio',
+    axcore: 'ontologenie-project',
+    homekeeper: 'homekeeper-project',
+  };
 
-  for (const repo of ['JJ-Yurim/gotya-portfolio', 'JJ-Yurim/itdam-portfolio', 'JJ-Yurim/kkakkung-portfolio', 'JJ-Yurim/ontologenie-project']) {
-    assert.match(html, new RegExp(`https://github.com/${repo}`));
+  for (const [project, repo] of Object.entries(repositories)) {
+    const panel = html.match(new RegExp(`<article class="project-detail-panel" data-project="${project}">([\\s\\S]*?)</article>`))?.[1];
+    assert.ok(panel, `Missing detail panel for ${project}`);
+    const links = [...panel.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>GitHub README<\/a>/g)];
+    assert.deepEqual(links.map((link) => link[1]), [`https://github.com/JJ-Yurim/${repo}#readme`]);
   }
 });
 
